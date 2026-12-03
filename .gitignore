@@ -1,0 +1,11 @@
+# Generated data and large downloads — not committed.
+data/*.tar.gz
+data/*.json
+data/*.nxml
+# Extracted book scratch (lives outside the repo).
+livertox_book/
+# Python bytecode.
+__pycache__/
+*.pyc
+# Local test outputs.
+*.local.html
